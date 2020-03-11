@@ -22,11 +22,12 @@ output:
 
  ## 2.Dictionary sorting
   
-    steps: 1.In this we are taking input of 2 dictionaries from user
+  steps: 
+1.In this we are taking input of 2 dictionaries from user
 
-            2.Using update function along with dictionary1 we are merging dictionary1 and dictionary2
+2.Using update function along with dictionary1 we are merging dictionary1 and dictionary2
     
-             3.Sorting of the dictionaries by using values is done by sorted method
+3.Sorting of the dictionaries by using values is done by sorted method
 
 code:
 ![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(8).png)
