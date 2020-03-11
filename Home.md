@@ -6,7 +6,7 @@ Srujan Reddy Tirupally:21
 # INTRODUCTION
  Deep Learning is a sub-class of AI. In this we will apply some fundamental ideas of Python and deep learning algorithms.
 # OBJECTIVE
-Min bjective is to use python concepts.
+Main objective is to use python and Deep learning concepts.
 # APPROACHES
 ## 1.Subset
  steps 
