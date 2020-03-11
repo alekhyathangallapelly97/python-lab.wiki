@@ -9,16 +9,16 @@ Srujan Reddy Tirupally:21
 Min bjective is to use python concepts.
 # APPROACHES
 ## 1.Subset
- steps 1.Taking an input as a set from user
+ steps 
+1.Taking an input as a set from user
 
-       2.Using power set concept to return the subset of the sets
+2.Using power set concept to return the subset of the sets
 
 code:
        ![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(6).png)
 
 output:
-
-       ![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(7).png)
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(7).png)
 
  ## 2.Dictionary sorting
   
@@ -37,11 +37,12 @@ output:
 
 ## 3.LIBRARY MANAGEMENT SYSTEM:
 
-steps:1.In this we are creating classes of library,student,faculty
+steps:
+1.In this we are creating classes of library,student,faculty
 
-       2.Library class consists of book details,student class consists of student details,faculty class consists of faculty details
+2.Library class consists of book details,student class consists of student details,faculty class consists of faculty details
   
-       3.Details of books will be displayed.students and faculty can choose books.
+3.Details of books will be displayed.students and faculty can choose books.
 
        code:
 
@@ -69,4 +70,85 @@ steps:1.In this we are using beautiful soup4 package to fetch the data from url 
 output:
 
 ![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(17).png)
+
+   ## 5.CLASSIFICATION:
+      1. Firstly, we are reading the data from adults.csv and removing the null values
+
+      2. We are making data into training and testing sets
+
+      3. Using NaiveBayes, KNN, SVM classifications we are printing the training and testing scores.
+ 
+  code:
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(18).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(19).png)
+
+  Output:
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(20).png)
+
+   ## 6. KMean
+  steps
+1.https://www.kaggle.com/maitree/wine-quality-selection#winequality-white.csv based on some features to find quaity of wine
+
+2.We are finding the null values in this  program
+
+3.Finding the correlation between the features
+
+4.Using Elbow method we found the number of clusters
+
+code:
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(21).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(22).png)
+
+output:
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(23).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(24).png)
+
+   ## 7. NLTP OPERATIONS
+1. In this program we are performimg basic nltp operations using nltk library
+2. We are taking an input file and frst performing tokenization and saving the output in Tokenize.txt
+3. We are performing Lemmatization and saving it in lemmatize.txt
+4. We are also performing trigrams operation 
+5. We are iterating through for loop to find the most repeating trigram
+code:
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(25).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(26).png)
+
+output:
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(36).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(34).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(35).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(33).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(27).png)
+
+## Multiple Regression using RMSE and R2
+steps:
+1. Using heart data set removed the null values and found out the correlations
+2. Using RMSE and R2 we found out the score 
+
+code:
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(28).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(29).png)
+
+output:
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(30).png)
+
+![](https://github.com/alekhyathangallapelly97/python-lab/blob/master/Output/Screenshot%20(31).png)
+
+
+
+
+
+
+
+  
 
